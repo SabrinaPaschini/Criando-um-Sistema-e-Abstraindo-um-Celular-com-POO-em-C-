@@ -1,0 +1,15 @@
+C:\Users\sabri\Desktop\projetos\bin\Debug\net10.0\projetos.exe
+C:\Users\sabri\Desktop\projetos\bin\Debug\net10.0\projetos.deps.json
+C:\Users\sabri\Desktop\projetos\bin\Debug\net10.0\projetos.runtimeconfig.json
+C:\Users\sabri\Desktop\projetos\bin\Debug\net10.0\projetos.dll
+C:\Users\sabri\Desktop\projetos\bin\Debug\net10.0\projetos.pdb
+C:\Users\sabri\Desktop\projetos\obj\Debug\net10.0\projetos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sabri\Desktop\projetos\obj\Debug\net10.0\projetos.AssemblyInfoInputs.cache
+C:\Users\sabri\Desktop\projetos\obj\Debug\net10.0\projetos.AssemblyInfo.cs
+C:\Users\sabri\Desktop\projetos\obj\Debug\net10.0\projetos.csproj.CoreCompileInputs.cache
+C:\Users\sabri\Desktop\projetos\obj\Debug\net10.0\projetos.sourcelink.json
+C:\Users\sabri\Desktop\projetos\obj\Debug\net10.0\projetos.dll
+C:\Users\sabri\Desktop\projetos\obj\Debug\net10.0\refint\projetos.dll
+C:\Users\sabri\Desktop\projetos\obj\Debug\net10.0\projetos.pdb
+C:\Users\sabri\Desktop\projetos\obj\Debug\net10.0\projetos.genruntimeconfig.cache
+C:\Users\sabri\Desktop\projetos\obj\Debug\net10.0\ref\projetos.dll

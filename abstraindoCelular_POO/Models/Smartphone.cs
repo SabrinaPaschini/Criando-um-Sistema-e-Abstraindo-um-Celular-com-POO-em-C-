@@ -27,9 +27,11 @@ namespace projetos.Models
 
         public void ReceberLigacao()
         {
-            Console.WriteLine("Recebendo ligacao do smartphone"); 
+            Console.WriteLine("Recebendo ligacao do smarphone..."); 
         }
 
-        public abstract void InstalarApp(String nomeapp); // tambem abstract 
+        public abstract void InstalarApp(string nomeapp); // tambem abstract, ele nao pode ter corpo, e quem herda, precisa obrigatoriamente implementar. 
+       
+
     }
 }
